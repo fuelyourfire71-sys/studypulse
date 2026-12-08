@@ -1,0 +1,119 @@
+@import "tailwindcss";
+@import "@fontsource/fraunces/latin-500.css";
+@import "@fontsource/fraunces/latin-600.css";
+@import "@fontsource/outfit/latin-400.css";
+@import "@fontsource/outfit/latin-500.css";
+@import "@fontsource/outfit/latin-600.css";
+
+@theme {
+  --font-sans: "Outfit", system-ui, sans-serif;
+  --font-display: "Fraunces", "Iowan Old Style", Palatino, Georgia, serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --color-bg: #0c0d10;
+  --color-surface: #14161c;
+  --color-surface-2: #1c1f27;
+  --color-fg: #f3f4f6;
+  --color-muted: #a3aab4;
+  --color-subtle: #727a86;
+  --color-accent: #e7ebf0;
+  --color-accent-fg: #0c0d10;
+  --color-ring: #9aafc4;
+  --color-danger: #c48989;
+  --color-border: color-mix(in oklab, #f3f4f6 12%, transparent);
+  --color-border-strong: color-mix(in oklab, #f3f4f6 22%, transparent);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-2xl: 36px;
+}
+
+:root {
+  --motion-quick: 150ms;
+  --motion-fast: 250ms;
+  --motion-emphasis: 500ms;
+  --ease-smooth-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --shadow-card: 0 10px 28px color-mix(in oklab, #000 32%, transparent);
+  color-scheme: dark;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    min-height: 100vh;
+    background-image: linear-gradient(180deg, #0c0d10 0%, #101218 100%);
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--color-fg) 18%, transparent);
+    color: var(--color-fg);
+  }
+}
+
+.flip-scene {
+  perspective: 1200px;
+}
+
+.flip-inner {
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform var(--motion-emphasis) var(--ease-smooth-out);
+}
+
+.flip-inner.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flip-face {
+  grid-area: 1 / 1;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.flip-back {
+  transform: rotateY(180deg);
+}
+
+.timer-arc {
+  transition: stroke-dashoffset var(--motion-fast) linear;
+}
+
+.pressable {
+  transition-property: background-color, color, border-color, opacity, scale;
+  transition-duration: var(--motion-quick);
+  transition-timing-function: var(--ease-out);
+}
+
+.pressable:active:not(:disabled) {
+  scale: 0.96;
+}
+
+.card-shadow {
+  box-shadow: var(--shadow-card);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flip-inner,
+  .timer-arc {
+    transition: none;
+  }
+
+  .pressable:active:not(:disabled) {
+    scale: 1;
+  }
+}

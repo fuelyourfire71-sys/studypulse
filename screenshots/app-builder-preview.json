@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "StudyPulse",
+      "hasCanvas": false,
+      "bodyTextLen": 284,
+      "bodyTextHash": "9ab5818287ed0f0aead51fa4d212852e91fbbcbe05ee6df2400df87146a2c7f1",
+      "bodyTextPrefix": "StudyPulse Write a card. Flip it. Hold the next 25 minutes. … sa",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "StudyPulse",
+      "hasCanvas": false,
+      "bodyTextLen": 258,
+      "bodyTextHash": "067bcaa44d9076dd01d6ba8646aed6362295f68fdfeed9a48ecaac526ccfe98b",
+      "bodyTextPrefix": "StudyPulse Write a card. Flip it. Hold the next 25 minutes. … sa",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

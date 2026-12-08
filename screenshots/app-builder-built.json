@@ -1,0 +1,41 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "StudyPulse",
+      "hasCanvas": false,
+      "bodyTextLen": 557,
+      "bodyTextHash": "b480ea6c067d22d25da1b8a7d1ad9bc1e56c2477caf2910e6a8656acdf7b62b7",
+      "bodyTextPrefix": "StudyPulse Write a card. Flip it. Hold the next 25 minutes. 6 sa",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "StudyPulse",
+      "hasCanvas": false,
+      "bodyTextLen": 531,
+      "bodyTextHash": "8edc8b5f9486c6d2f381282ad26aef39e8cfc834f41c7a7939c4e3e79c9dbf27",
+      "bodyTextPrefix": "StudyPulse Write a card. Flip it. Hold the next 25 minutes. 6 sa",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: body text changed (284 -> 557 chars, hash mismatch)",
+    "mobile: body text changed (258 -> 531 chars, hash mismatch)"
+  ]
+}
